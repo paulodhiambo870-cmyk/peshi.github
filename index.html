@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peshy IT Solution</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+background:#f4f6f9;
+}
+
+header{
+background:#0a3d62;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+text-align:center;
+background:#1e5f8a;
+padding:10px;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+text-align:center;
+padding:50px;
+background:#dff6ff;
+}
+
+.hero button{
+padding:12px 25px;
+border:none;
+background:#0a3d62;
+color:white;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.services{
+padding:40px;
+text-align:center;
+}
+
+.service-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:25px;
+}
+
+.service{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.service i{
+font-size:40px;
+color:#0a3d62;
+margin-bottom:15px;
+}
+
+.price{
+color:#27ae60;
+font-weight:bold;
+margin:10px 0;
+}
+
+.service button{
+padding:10px 18px;
+border:none;
+background:#0a3d62;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+.contact{
+background:#0a3d62;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+.contact button{
+padding:12px 25px;
+background:#27ae60;
+border:none;
+color:white;
+font-size:16px;
+border-radius:6px;
+cursor:pointer;
+}
+
+footer{
+text-align:center;
+padding:15px;
+background:#1e5f8a;
+color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Peshy IT Solution</h1>
+<p>Professional ICT Services</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<h2>Your Trusted ICT Technician</h2>
+<p>We provide professional computer and technology services.</p>
+<button onclick="window.location.href='#services'">View Services</button>
+</section>
+
+<section class="services" id="services">
+
+<h2>Our ICT Services</h2>
+
+<div class="service-container">
+
+<div class="service">
+<i class="fas fa-laptop"></i>
+<h3>Computer Repair</h3>
+<p class="price">Ksh 1500</p>
+<button>Order Service</button>
+</div>
+
+<div class="service">
+<i class="fas fa-wifi"></i>
+<h3>Network Installation</h3>
+<p class="price">Ksh 3000</p>
+<button>Order Service</button>
+</div>
+
+<div class="service">
+<i class="fas fa-download"></i>
+<h3>Software Installation</h3>
+<p class="price">Ksh 800</p>
+<button>Order Service</button>
+</div>
+
+<div class="service">
+<i class="fas fa-shield-alt"></i>
+<h3>Virus Removal</h3>
+<p class="price">Ksh 1000</p>
+<button>Order Service</button>
+</div>
+
+<div class="service">
+<i class="fas fa-print"></i>
+<h3>Printing Services</h3>
+<p class="price">Ksh 10 per page</p>
+<button>Order Service</button>
+</div>
+
+<div class="service">
+<i class="fas fa-globe"></i>
+<h3>Website Design</h3>
+<p class="price">Ksh 5000</p>
+<button>Order Service</button>
+</div>
+
+<div class="service">
+<i class="fas fa-database"></i>
+<h3>Data Recovery</h3>
+<p class="price">Ksh 2500</p>
+<button>Order Service</button>
+</div>
+
+<div class="service">
+<i class="fas fa-camera"></i>
+<h3>CCTV Installation</h3>
+<p class="price">Ksh 7000</p>
+<button>Order Service</button>
+</div>
+
+</div>
+</section>
+
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+<p>Call or WhatsApp for ICT services</p>
+
+<p><b>Phone: 0742307231</b></p>
+
+<button onclick="window.location.href='tel:0742307231'">
+Call Now
+</button>
+
+</section>
+
+<footer>
+<p>© 2026 Peshy IT Solution | ICT Technician</p>
+</footer>
+
+</body>
+</html>
